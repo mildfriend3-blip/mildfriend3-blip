@@ -87,16 +87,16 @@ const mildfriend = {
       <p><a href="https://github.com/mildfriend3-blip/aegis"><img alt="source code" src="https://img.shields.io/badge/Source_Code-0d1117?style=for-the-badge&logo=github&logoColor=00FF41&labelColor=0d1117&color=2ea043" /></a></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/mildfriend3-blip/ztag-gateway">ztag-gateway</a></h3>
-      <p>Distributed Zero-Trust Access Gateway — Go data plane proxy with JWT + device binding, Redis revocation and sliding-window rate limiting, OPA policy decisions, and an async audit pipeline (4th year capstone).</p>
-      <p><img alt="Go" src="https://img.shields.io/badge/Go-0d1117?style=flat-square&logo=go&logoColor=00FF41" /> <img alt="Shell" src="https://img.shields.io/badge/Shell-0d1117?style=flat-square&logo=gnubash&logoColor=00FF41" /> <img alt="OPA" src="https://img.shields.io/badge/OPA-0d1117?style=flat-square&logo=openpolicyagent&logoColor=00FF41" /></p>
-      <p><img alt="last commit" src="https://img.shields.io/github/last-commit/mildfriend3-blip/ztag-gateway?style=flat-square&color=00FF41&labelColor=0d1117&label=Last%20Commit" /> <img alt="commit activity" src="https://img.shields.io/github/commit-activity/m/mildfriend3-blip/ztag-gateway?style=flat-square&color=2ea043&labelColor=0d1117&label=Commits" /> <img alt="stars" src="https://img.shields.io/github/stars/mildfriend3-blip/ztag-gateway?style=flat-square&color=10B981&labelColor=0d1117" /></p>
-      <p><a href="https://mildfriend3-blip.github.io/ztag-gateway/"><img alt="live demo" src="https://img.shields.io/badge/Live_Demo-00FF41?style=for-the-badge&logo=vercel&logoColor=0d1117&labelColor=00FF41&color=00FF41" /></a> <a href="https://github.com/mildfriend3-blip/ztag-gateway"><img alt="source code" src="https://img.shields.io/badge/Source_Code-0d1117?style=for-the-badge&logo=github&logoColor=00FF41&labelColor=0d1117&color=2ea043" /></a></p>
+      <h3><a href="https://github.com/mildfriend3-blip/royal-chess-3d">royal-chess-3d</a></h3>
+      <p>Luxury realistic 3D chess game built with React, Three.js, chess.js, and Stockfish</p>
+      <p><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=00FF41" /> <img alt="CSS3" src="https://img.shields.io/badge/CSS3-0d1117?style=flat-square&logo=css3&logoColor=00FF41" /> <img alt="HTML5" src="https://img.shields.io/badge/HTML5-0d1117?style=flat-square&logo=html5&logoColor=00FF41" /></p>
+      <p><img alt="last commit" src="https://img.shields.io/github/last-commit/mildfriend3-blip/royal-chess-3d?style=flat-square&color=00FF41&labelColor=0d1117&label=Last%20Commit" /> <img alt="commit activity" src="https://img.shields.io/github/commit-activity/m/mildfriend3-blip/royal-chess-3d?style=flat-square&color=2ea043&labelColor=0d1117&label=Commits" /> <img alt="stars" src="https://img.shields.io/github/stars/mildfriend3-blip/royal-chess-3d?style=flat-square&color=10B981&labelColor=0d1117" /></p>
+      <p><a href="https://github.com/mildfriend3-blip/royal-chess-3d"><img alt="source code" src="https://img.shields.io/badge/Source_Code-0d1117?style=for-the-badge&logo=github&logoColor=00FF41&labelColor=0d1117&color=2ea043" /></a></p>
     </td>
   </tr>
 </table>
 
-<sub>Ranked by commits in the last 30 days, then 90 days, then recency. Last rebuilt 03 Dec 2026, 02:26 UTC.</sub>
+<sub>Ranked by commits in the last 30 days, then 90 days, then recency. Last rebuilt 04 Dec 2026, 04:23 UTC.</sub>
 <!-- LIVE_PROJECTS_END -->
 
 ---
