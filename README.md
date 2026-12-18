@@ -96,7 +96,7 @@ const mildfriend = {
   </tr>
 </table>
 
-<sub>Ranked by commits in the last 30 days, then 90 days, then recency. Last rebuilt 17 Dec 2026, 09:56 UTC.</sub>
+<sub>Ranked by commits in the last 30 days, then 90 days, then recency. Last rebuilt 18 Dec 2026, 09:41 UTC.</sub>
 <!-- LIVE_PROJECTS_END -->
 
 ---
@@ -137,7 +137,7 @@ const mildfriend = {
 
 <!-- LIVE_LANGS_START -->
 <p align="center">
-  <img alt="Python" src="https://img.shields.io/badge/Python-43.2%25-00FF41?style=for-the-badge&labelColor=0d1117&color=2ea043" />
+  <img alt="Python" src="https://img.shields.io/badge/Python-43.3%25-00FF41?style=for-the-badge&labelColor=0d1117&color=2ea043" />
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-34.1%25-00FF41?style=for-the-badge&labelColor=0d1117&color=2ea043" />
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-12.4%25-00FF41?style=for-the-badge&labelColor=0d1117&color=2ea043" />
   <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-4.1%25-00FF41?style=for-the-badge&labelColor=0d1117&color=2ea043" />
