@@ -87,16 +87,16 @@ const mildfriend = {
       <p><a href="https://github.com/mildfriend3-blip/aegis"><img alt="source code" src="https://img.shields.io/badge/Source_Code-0d1117?style=for-the-badge&logo=github&logoColor=00FF41&labelColor=0d1117&color=2ea043" /></a></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/mildfriend3-blip/redactthenask">redactthenask</a></h3>
-      <p>Ask anything about a sensitive document. Leak nothing. A privacy firewall for AI built on Firebase AI Logic hybrid inference: Gemini Nano redacts on device, cloud Gemini reasons over the sanitised text, names restored locally.</p>
-      <p><img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=00FF41" /> <img alt="CSS3" src="https://img.shields.io/badge/CSS3-0d1117?style=flat-square&logo=css3&logoColor=00FF41" /> <img alt="HTML5" src="https://img.shields.io/badge/HTML5-0d1117?style=flat-square&logo=html5&logoColor=00FF41" /></p>
-      <p><img alt="last commit" src="https://img.shields.io/github/last-commit/mildfriend3-blip/redactthenask?style=flat-square&color=00FF41&labelColor=0d1117&label=Last%20Commit" /> <img alt="commit activity" src="https://img.shields.io/github/commit-activity/m/mildfriend3-blip/redactthenask?style=flat-square&color=2ea043&labelColor=0d1117&label=Commits" /> <img alt="stars" src="https://img.shields.io/github/stars/mildfriend3-blip/redactthenask?style=flat-square&color=10B981&labelColor=0d1117" /></p>
-      <p><a href="https://github.com/mildfriend3-blip/redactthenask"><img alt="source code" src="https://img.shields.io/badge/Source_Code-0d1117?style=for-the-badge&logo=github&logoColor=00FF41&labelColor=0d1117&color=2ea043" /></a></p>
+      <h3><a href="https://github.com/mildfriend3-blip/royal-chess-3d">royal-chess-3d</a></h3>
+      <p>Luxury realistic 3D chess game built with React, Three.js, chess.js, and Stockfish</p>
+      <p><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=00FF41" /> <img alt="CSS3" src="https://img.shields.io/badge/CSS3-0d1117?style=flat-square&logo=css3&logoColor=00FF41" /> <img alt="HTML5" src="https://img.shields.io/badge/HTML5-0d1117?style=flat-square&logo=html5&logoColor=00FF41" /></p>
+      <p><img alt="last commit" src="https://img.shields.io/github/last-commit/mildfriend3-blip/royal-chess-3d?style=flat-square&color=00FF41&labelColor=0d1117&label=Last%20Commit" /> <img alt="commit activity" src="https://img.shields.io/github/commit-activity/m/mildfriend3-blip/royal-chess-3d?style=flat-square&color=2ea043&labelColor=0d1117&label=Commits" /> <img alt="stars" src="https://img.shields.io/github/stars/mildfriend3-blip/royal-chess-3d?style=flat-square&color=10B981&labelColor=0d1117" /></p>
+      <p><a href="https://github.com/mildfriend3-blip/royal-chess-3d"><img alt="source code" src="https://img.shields.io/badge/Source_Code-0d1117?style=for-the-badge&logo=github&logoColor=00FF41&labelColor=0d1117&color=2ea043" /></a></p>
     </td>
   </tr>
 </table>
 
-<sub>Ranked by commits in the last 30 days, then 90 days, then recency. Last rebuilt 22 Dec 2026, 10:20 UTC.</sub>
+<sub>Ranked by commits in the last 30 days, then 90 days, then recency. Last rebuilt 23 Dec 2026, 10:11 UTC.</sub>
 <!-- LIVE_PROJECTS_END -->
 
 ---
