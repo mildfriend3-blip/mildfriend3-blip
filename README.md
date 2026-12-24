@@ -96,7 +96,7 @@ const mildfriend = {
   </tr>
 </table>
 
-<sub>Ranked by commits in the last 30 days, then 90 days, then recency. Last rebuilt 23 Dec 2026, 10:11 UTC.</sub>
+<sub>Ranked by commits in the last 30 days, then 90 days, then recency. Last rebuilt 24 Dec 2026, 10:28 UTC.</sub>
 <!-- LIVE_PROJECTS_END -->
 
 ---
