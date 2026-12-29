@@ -96,7 +96,7 @@ const mildfriend = {
   </tr>
 </table>
 
-<sub>Ranked by commits in the last 30 days, then 90 days, then recency. Last rebuilt 28 Dec 2026, 11:38 UTC.</sub>
+<sub>Ranked by commits in the last 30 days, then 90 days, then recency. Last rebuilt 29 Dec 2026, 11:06 UTC.</sub>
 <!-- LIVE_PROJECTS_END -->
 
 ---
@@ -137,12 +137,12 @@ const mildfriend = {
 
 <!-- LIVE_LANGS_START -->
 <p align="center">
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-36.4%25-00FF41?style=for-the-badge&labelColor=0d1117&color=2ea043" />
-  <img alt="Python" src="https://img.shields.io/badge/Python-32.5%25-00FF41?style=for-the-badge&labelColor=0d1117&color=2ea043" />
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-22.2%25-00FF41?style=for-the-badge&labelColor=0d1117&color=2ea043" />
-  <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-3.7%25-00FF41?style=for-the-badge&labelColor=0d1117&color=2ea043" />
-  <img alt="Go" src="https://img.shields.io/badge/Go-3.2%25-00FF41?style=for-the-badge&labelColor=0d1117&color=2ea043" />
-  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-0.6%25-00FF41?style=for-the-badge&labelColor=0d1117&color=2ea043" />
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-34.9%25-00FF41?style=for-the-badge&labelColor=0d1117&color=2ea043" />
+  <img alt="Python" src="https://img.shields.io/badge/Python-23.3%25-00FF41?style=for-the-badge&labelColor=0d1117&color=2ea043" />
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-21.3%25-00FF41?style=for-the-badge&labelColor=0d1117&color=2ea043" />
+  <img alt="Go" src="https://img.shields.io/badge/Go-15.1%25-00FF41?style=for-the-badge&labelColor=0d1117&color=2ea043" />
+  <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-3.6%25-00FF41?style=for-the-badge&labelColor=0d1117&color=2ea043" />
+  <img alt="Shell" src="https://img.shields.io/badge/Shell-0.5%25-00FF41?style=for-the-badge&labelColor=0d1117&color=2ea043" />
 </p>
 <!-- LIVE_LANGS_END -->
 
