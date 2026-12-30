@@ -55,14 +55,21 @@ const mildfriend = {
       <p><a href="https://github.com/mildfriend3-blip/SentinelCore"><img alt="source code" src="https://img.shields.io/badge/Source_Code-0d1117?style=for-the-badge&logo=github&logoColor=00FF41&labelColor=0d1117&color=2ea043" /></a></p>
     </td>
     <td width="50%" valign="top">
+      <h3><a href="https://github.com/mildfriend3-blip/trailforge">trailforge</a></h3>
+      <p>](https://github.com/mildfriend3-blip/trailforge/actions/workflows/android-ci.yml).</p>
+      <p><img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-0d1117?style=flat-square&logo=kotlin&logoColor=00FF41" /> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=00FF41" /></p>
+      <p><img alt="last commit" src="https://img.shields.io/github/last-commit/mildfriend3-blip/trailforge?style=flat-square&color=00FF41&labelColor=0d1117&label=Last%20Commit" /> <img alt="commit activity" src="https://img.shields.io/github/commit-activity/m/mildfriend3-blip/trailforge?style=flat-square&color=2ea043&labelColor=0d1117&label=Commits" /> <img alt="stars" src="https://img.shields.io/github/stars/mildfriend3-blip/trailforge?style=flat-square&color=10B981&labelColor=0d1117" /></p>
+      <p><a href="https://github.com/mildfriend3-blip/trailforge"><img alt="source code" src="https://img.shields.io/badge/Source_Code-0d1117?style=for-the-badge&logo=github&logoColor=00FF41&labelColor=0d1117&color=2ea043" /></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/mildfriend3-blip/dualboot-cloud">dualboot-cloud</a></h3>
       <p>DualBoot Cloud: Kali Linux &amp; Parrot OS browser dual-boot preview (GitHub Pages) + unified KVM/Proxmox blueprint</p>
       <p><img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=00FF41" /> <img alt="CSS3" src="https://img.shields.io/badge/CSS3-0d1117?style=flat-square&logo=css3&logoColor=00FF41" /> <img alt="HTML5" src="https://img.shields.io/badge/HTML5-0d1117?style=flat-square&logo=html5&logoColor=00FF41" /></p>
       <p><img alt="last commit" src="https://img.shields.io/github/last-commit/mildfriend3-blip/dualboot-cloud?style=flat-square&color=00FF41&labelColor=0d1117&label=Last%20Commit" /> <img alt="commit activity" src="https://img.shields.io/github/commit-activity/m/mildfriend3-blip/dualboot-cloud?style=flat-square&color=2ea043&labelColor=0d1117&label=Commits" /> <img alt="stars" src="https://img.shields.io/github/stars/mildfriend3-blip/dualboot-cloud?style=flat-square&color=10B981&labelColor=0d1117" /></p>
       <p><a href="https://mildfriend3-blip.github.io/dualboot-cloud/"><img alt="live demo" src="https://img.shields.io/badge/Live_Demo-00FF41?style=for-the-badge&logo=vercel&logoColor=0d1117&labelColor=00FF41&color=00FF41" /></a> <a href="https://github.com/mildfriend3-blip/dualboot-cloud"><img alt="source code" src="https://img.shields.io/badge/Source_Code-0d1117?style=for-the-badge&logo=github&logoColor=00FF41&labelColor=0d1117&color=2ea043" /></a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/mildfriend3-blip/jeevmesh">jeevmesh</a></h3>
       <p>JeevMesh — Offline-first emergency response, ERSS-112 &amp; India health hierarchy platform</p>
@@ -70,6 +77,8 @@ const mildfriend = {
       <p><img alt="last commit" src="https://img.shields.io/github/last-commit/mildfriend3-blip/jeevmesh?style=flat-square&color=00FF41&labelColor=0d1117&label=Last%20Commit" /> <img alt="commit activity" src="https://img.shields.io/github/commit-activity/m/mildfriend3-blip/jeevmesh?style=flat-square&color=2ea043&labelColor=0d1117&label=Commits" /> <img alt="stars" src="https://img.shields.io/github/stars/mildfriend3-blip/jeevmesh?style=flat-square&color=10B981&labelColor=0d1117" /></p>
       <p><a href="https://jeevmesh-web.mildfriend3-actionproof.workers.dev"><img alt="live demo" src="https://img.shields.io/badge/Live_Demo-00FF41?style=for-the-badge&logo=vercel&logoColor=0d1117&labelColor=00FF41&color=00FF41" /></a> <a href="https://github.com/mildfriend3-blip/jeevmesh"><img alt="source code" src="https://img.shields.io/badge/Source_Code-0d1117?style=for-the-badge&logo=github&logoColor=00FF41&labelColor=0d1117&color=2ea043" /></a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/mildfriend3-blip/zerobar-jk">zerobar-jk</a></h3>
       <p>ZeroBar J&amp;K — Offline-first Jammu &amp; Kashmir UT vector navigation, GNSS, transit fare decoder, Hindi/Dogri voice &amp; Home Connect PWA</p>
@@ -77,8 +86,6 @@ const mildfriend = {
       <p><img alt="last commit" src="https://img.shields.io/github/last-commit/mildfriend3-blip/zerobar-jk?style=flat-square&color=00FF41&labelColor=0d1117&label=Last%20Commit" /> <img alt="commit activity" src="https://img.shields.io/github/commit-activity/m/mildfriend3-blip/zerobar-jk?style=flat-square&color=2ea043&labelColor=0d1117&label=Commits" /> <img alt="stars" src="https://img.shields.io/github/stars/mildfriend3-blip/zerobar-jk?style=flat-square&color=10B981&labelColor=0d1117" /></p>
       <p><a href="https://zerobar-jk.vercel.app"><img alt="live demo" src="https://img.shields.io/badge/Live_Demo-00FF41?style=for-the-badge&logo=vercel&logoColor=0d1117&labelColor=00FF41&color=00FF41" /></a> <a href="https://github.com/mildfriend3-blip/zerobar-jk"><img alt="source code" src="https://img.shields.io/badge/Source_Code-0d1117?style=for-the-badge&logo=github&logoColor=00FF41&labelColor=0d1117&color=2ea043" /></a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/mildfriend3-blip/tatkal-companion">tatkal-companion</a></h3>
       <p>Local tatkal booking co-pilot for Indian Railways: window timings, reminder plan, readiness checklist, second-by-second pacing and PNR tracking. No IRCTC automation.</p>
@@ -86,17 +93,10 @@ const mildfriend = {
       <p><img alt="last commit" src="https://img.shields.io/github/last-commit/mildfriend3-blip/tatkal-companion?style=flat-square&color=00FF41&labelColor=0d1117&label=Last%20Commit" /> <img alt="commit activity" src="https://img.shields.io/github/commit-activity/m/mildfriend3-blip/tatkal-companion?style=flat-square&color=2ea043&labelColor=0d1117&label=Commits" /> <img alt="stars" src="https://img.shields.io/github/stars/mildfriend3-blip/tatkal-companion?style=flat-square&color=10B981&labelColor=0d1117" /></p>
       <p><a href="https://github.com/mildfriend3-blip/tatkal-companion"><img alt="source code" src="https://img.shields.io/badge/Source_Code-0d1117?style=for-the-badge&logo=github&logoColor=00FF41&labelColor=0d1117&color=2ea043" /></a></p>
     </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/mildfriend3-blip/actionproof-mvp">actionproof-mvp</a></h3>
-      <p>ActionProof — Enterprise AI Action Authorization Platform (FastAPI / Cloudflare Workers + D1 / SHA-256 + Ed25519)</p>
-      <p><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=00FF41" /> <img alt="Python" src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=00FF41" /> <img alt="CSS3" src="https://img.shields.io/badge/CSS3-0d1117?style=flat-square&logo=css3&logoColor=00FF41" /></p>
-      <p><img alt="last commit" src="https://img.shields.io/github/last-commit/mildfriend3-blip/actionproof-mvp?style=flat-square&color=00FF41&labelColor=0d1117&label=Last%20Commit" /> <img alt="commit activity" src="https://img.shields.io/github/commit-activity/m/mildfriend3-blip/actionproof-mvp?style=flat-square&color=2ea043&labelColor=0d1117&label=Commits" /> <img alt="stars" src="https://img.shields.io/github/stars/mildfriend3-blip/actionproof-mvp?style=flat-square&color=10B981&labelColor=0d1117" /></p>
-      <p><a href="https://actionproof.mildfriend3-actionproof.workers.dev"><img alt="live demo" src="https://img.shields.io/badge/Live_Demo-00FF41?style=for-the-badge&logo=vercel&logoColor=0d1117&labelColor=00FF41&color=00FF41" /></a> <a href="https://github.com/mildfriend3-blip/actionproof-mvp"><img alt="source code" src="https://img.shields.io/badge/Source_Code-0d1117?style=for-the-badge&logo=github&logoColor=00FF41&labelColor=0d1117&color=2ea043" /></a></p>
-    </td>
   </tr>
 </table>
 
-<sub>Ranked by commits in the last 30 days, then 90 days, then recency. Last rebuilt 29 Dec 2026, 11:06 UTC.</sub>
+<sub>Ranked by commits in the last 30 days, then 90 days, then recency. Last rebuilt 30 Dec 2026, 10:50 UTC.</sub>
 <!-- LIVE_PROJECTS_END -->
 
 ---
@@ -137,11 +137,11 @@ const mildfriend = {
 
 <!-- LIVE_LANGS_START -->
 <p align="center">
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-34.9%25-00FF41?style=for-the-badge&labelColor=0d1117&color=2ea043" />
-  <img alt="Python" src="https://img.shields.io/badge/Python-23.3%25-00FF41?style=for-the-badge&labelColor=0d1117&color=2ea043" />
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-21.3%25-00FF41?style=for-the-badge&labelColor=0d1117&color=2ea043" />
-  <img alt="Go" src="https://img.shields.io/badge/Go-15.1%25-00FF41?style=for-the-badge&labelColor=0d1117&color=2ea043" />
-  <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-3.6%25-00FF41?style=for-the-badge&labelColor=0d1117&color=2ea043" />
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-33.2%25-00FF41?style=for-the-badge&labelColor=0d1117&color=2ea043" />
+  <img alt="Python" src="https://img.shields.io/badge/Python-22.2%25-00FF41?style=for-the-badge&labelColor=0d1117&color=2ea043" />
+  <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-15.2%25-00FF41?style=for-the-badge&labelColor=0d1117&color=2ea043" />
+  <img alt="Go" src="https://img.shields.io/badge/Go-14.3%25-00FF41?style=for-the-badge&labelColor=0d1117&color=2ea043" />
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-13.3%25-00FF41?style=for-the-badge&labelColor=0d1117&color=2ea043" />
   <img alt="Shell" src="https://img.shields.io/badge/Shell-0.5%25-00FF41?style=for-the-badge&labelColor=0d1117&color=2ea043" />
 </p>
 <!-- LIVE_LANGS_END -->
